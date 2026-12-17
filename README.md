@@ -4,12 +4,12 @@ A repository containing my project euler solutions and the documentations behind
 
 | Problem ID | Problem Title | Difficulty Rank | Primary Topics | Key Technique / Takeaway | Write-up |
 | ---------- | ------------- | --------------- | -------------- | ------------------------ | -------- |
-| 001 | Multiples Of 3 Or 5|Rank 7 |Basic loops, modulo arithmetic, and inclusion–exclusion principle|No major takeaway made , but did lead to a usage of inclusion-exclusion, which I had not used often before , allowing me to develop in using it||  
+| 001 | Multiples Of 3 Or 5|Rank 7 |Basic loops, modulo arithmetic, and inclusion–exclusion principle|No major takeaway made , but did lead to a usage of inclusion-exclusion to obtain required values, which I had not used often before , allowing me to develop in using it||  
 | 002 |Even Fibonnaci Numbers|Rank 3|Fibonacci sequence generation and parity filtering|Utilised loops to generate a fibonacci sequence , then used parity to obtain the required terms || 
-| 003 |Largest Prime Factor|Rank 8 |Prime factorization and trial division|Used prime factorization to obtain prime factors by using trial division to see if a factor is prime ||
+| 003 |Largest Prime Factor|Rank 8 |Prime factorization and trial division|Used prime factorization to obtain prime factors by using trial division from 1 to $\sqrt{x}$ on factors to find the prime factors ||
 | 004 |Largest Palindrome Product|Rank 13 |Nested for loops , String Manipulation | | |
 | 005 |Smallest Multiple|Rank 11 |Least Common Multiple (LCM) and prime power decomposition| ||
-| 006 |Sum Square Difference|Rank 1|Sum of arithmetic series and sum of squares of natural numbers| || 
+| 006 |Sum Square Difference|Rank 1|Sum of  arithmetic series and sum of squares of natural numbers| || 
 | 007 |10001st Prime |Rank 6|Primality testing and prime number generation| || 
 | 008 |Largest Product In A Series|Rank 27|Sliding window technique and string-to-integer parsing| || 
 | 009 |Special Pythagorean Triplet|Rank 5|Pythagorean / Euclidean geometry , Algebra| || 
