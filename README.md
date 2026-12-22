@@ -18,6 +18,10 @@ A repository containing my project euler solutions and the documentations behind
 | 012 |Highly Divisible Triangular Number |Rank 37 |Divisor count checking , triangular number generation|No key takeaways made but utilise divisor count checking and triangular number generation for the first time , used divisor count check and triangular number generation functions || 
 | 013 |Large Sum |Rank 39|String to integer parsing , Arbitrary-precision arithmetic|Learnt arbitrary-precision arithmetic to bypass number bit limits, Used string to integer parsing to convert 50 digit sections of the number into 50 digit strings then convert these into integers and add together || 
 | 014 |Longest Collatz Sequence |Rank 34|Recursion , Memoization / caching|Learnt how to apply recursion via solving this problem , used recurrence relation sequences that continue until reaching 0 and obtained their length||
+| 015 |Lattice Paths|Rank 61| | | | 
 | 016 |Power Digit Sum|Rank 4|Exponentiation , String to Integer parsing |Learnt how to bypass integer bit limits in python , used exponentiation and string to integer parsing ||
 | 017 |Number Letter Counts|Rank 73|String manipulation, rule-based parsing, and edge-case logic|Learnt rule basing parsing using selection to store the digits in word form , used rule based parsing to convert digits into word form , then used concatenation to add all these words to a string , then check the length of the string to get the amount of letters used in it || 
 | 018 |Maximum Path Sum I| Rank 67|2D arrays and array traversal , Dynamic Programming|Struggling on how to do this problem without brute force I learnt the necessary algorithm to efficiently solve it without brute force (bottom up dynamic programming) , I used bottom up dynamic programming to efficiently find the maximum path without brute force||
+| 019 |Counting Sundays|Rank 70| | | |
+| 020 |Factorial Digit Sum|Rank 4|Arbitrary-precision arithmetic ,integer to string parsing|No key takeaways made ,bypassed bit limits and used integer to string conversion to find sum of digits| |
+
