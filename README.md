@@ -24,4 +24,8 @@ A repository containing my project euler solutions and the documentations behind
 | 018 |Maximum Path Sum I| Rank 67|2D arrays and array traversal , Dynamic Programming|Struggling on how to do this problem without brute force I learnt the necessary algorithm to efficiently solve it without brute force (bottom up dynamic programming) , I used bottom up dynamic programming to efficiently find the maximum path without brute force||
 | 019 |Counting Sundays|Rank 70| | | |
 | 020 |Factorial Digit Sum|Rank 4|Arbitrary-precision arithmetic ,integer to string parsing|No key takeaways made ,bypassed bit limits and used integer to string conversion to find sum of digits| |
-
+| 021 |Amicable numbers|Rank 48| | | |
+| 022 |Names Scores|Rank 17| | | |
+| 023 |Non-Abundant Sums|Rank 80| | | |
+| 024 |Lexicographic Permutations|Rank 64| | | |
+| 025 |1000 Digit Fibonacci Number|Rank 43| | | |
